@@ -1,0 +1,5 @@
+# HTTP library for API calls
+requests
+
+# Telegram Bot API library (v20+), including dependencies for JobQueue
+python-telegram-bot[job-queue]==22.5
